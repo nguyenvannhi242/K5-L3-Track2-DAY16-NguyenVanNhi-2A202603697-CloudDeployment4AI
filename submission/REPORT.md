@@ -4,7 +4,7 @@
 
 | Trường | Giá trị |
 | --- | --- |
-| Họ tên và MSSV | Nguyen Van Nhi · 2A202603697 |
+| Họ tên và MSSV | Nguyễn Văn Nhi · 2A202603697 |
 | Cloud và cách triển khai | AWS CLI, CloudFormation, Amazon ECR và ECS Fargate |
 | Tên lab và Region | `day16-2a202603697` · `ap-southeast-2` |
 | Release, provider và model | `v1` · `deepseek` · `deepseek-flash` |
